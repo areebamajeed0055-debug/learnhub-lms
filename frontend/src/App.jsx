@@ -16,6 +16,7 @@ import Login from './pages/public/Login';
 import Register from './pages/public/Register';
 
 import StudentDashboard from './pages/student/StudentDashboard';
+import ProfilePage from './pages/student/ProfilePage';
 import InstructorDashboard from './pages/instructor/InstructorDashboard';
 import AdminDashboard from './pages/admin/AdminDashboard';
 
@@ -48,6 +49,15 @@ function App() {
           />
 
           <Route
+            path="/student/profile"
+            element={
+              <ProtectedRoute roles={['student']}>
+                <ProfilePage />
+              </ProtectedRoute>
+            }
+          />
+
+          <Route
             path="/instructor/dashboard"
             element={
               <ProtectedRoute roles={['instructor']}>
@@ -68,15 +78,7 @@ function App() {
           <Route
             path="*"
             element={
-              <div
-                style={{
-                  textAlign: 'center',
-                  padding: '80px',
-                  color: '#fff',
-                  background: '#0f0f13',
-                  minHeight: '100vh',
-                }}
-              >
+              <div style={{ textAlign: 'center', padding: '80px', color: '#fff', background: '#0f0f13', minHeight: '100vh' }}>
                 <h1>404 - Page Not Found</h1>
               </div>
             }

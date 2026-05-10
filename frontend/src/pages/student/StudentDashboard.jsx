@@ -44,6 +44,9 @@ const StudentDashboard = () => {
         <Link to="/courses" style={{ background: 'linear-gradient(135deg,#a855f7,#7c3aed)', color: '#fff', padding: '11px 22px', borderRadius: '10px', textDecoration: 'none', fontSize: '14px', fontWeight: '600', whiteSpace: 'nowrap' }}>
           + Enroll in Course
         </Link>
+        <Link to="/student/profile" style={{ background: '#1a1a24', color: '#a855f7', padding: '11px 22px', borderRadius: '10px', textDecoration: 'none', fontSize: '14px', fontWeight: '600', border: '1px solid #a855f733', marginLeft: '10px' }}>
+          My Profile
+        </Link>
       </div>
 
       {/* Stats */}
